@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "id": "shadow-patch-opening",
+  "title": "皮影修复的补皮用料台 · 开场",
+  "client": "archive",
+  "seed": 20251208,
+  "stock": {
+    "sheet-up": 4,
+    "sheet-down": 4,
+    "sliver-up": 6,
+    "sliver-down": 6
+  },
+  "demands": [
+    "sleeve-chest",
+    "index-tip",
+    "thumb-base",
+    "wrist",
+    "middle-tip",
+    "index-base",
+    "middle-base"
+  ],
+  "note": "右臂三指与袖口待补；两张旧皮明暗相近、纹路相反。"
+}

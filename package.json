@@ -1,0 +1,15 @@
+{
+  "name": "shadow-puppet-patch-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:ui": "node tools/ui-smoke.mjs",
+    "test:winnable": "node tools/ui-winnable.mjs && node tools/ui-verify-winnable.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

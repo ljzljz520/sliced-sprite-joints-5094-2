@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>皮影修复的补皮用料台</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="lamp-dot" aria-hidden="true"></span>
+        <h1>皮影修复的补皮用料台</h1>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-opening" class="ghost" type="button">开场样本</button>
+        <button id="btn-verify" class="ghost" type="button">验看人入口</button>
+        <button id="btn-review" class="ghost" type="button">交付回看</button>
+        <button id="btn-reset" class="ghost" type="button">重开</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="bench" aria-label="关节图与用料">
+        <div class="diagram-wrap">
+          <svg id="puppet" viewBox="0 0 720 520" role="img" aria-label="右臂皮偶关节图"></svg>
+          <div class="lamp-glow" aria-hidden="true"></div>
+        </div>
+        <div id="joint-status" class="joint-status"></div>
+      </section>
+
+      <aside class="dock" aria-label="用料台">
+        <div id="task" class="task"></div>
+        <div id="client-card" class="client-card"></div>
+        <div id="stock" class="stock"></div>
+        <div id="probe" class="probe"></div>
+        <div id="actions" class="actions"></div>
+      </aside>
+    </main>
+
+    <section id="ledger" class="ledger" hidden></section>
+  </div>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button id="modal-close" class="ghost" type="button" aria-label="关闭">×</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
